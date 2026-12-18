@@ -1,4 +1,4 @@
-# Better Battery Charger
+# Drag Batteries from Chargers
 
 See the [README](README.md) for controls, builds and tests. A default build installs the DLL and manifest into the game. Run the checks against that installed copy.
 

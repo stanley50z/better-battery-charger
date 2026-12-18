@@ -1,10 +1,10 @@
-# Better Battery Charger
+# Drag Batteries from Chargers
 
 Left-drag a visible battery straight out of the standard 2×4 recharger in [Probably Stolen](https://store.steampowered.com/app/4348910/). Grab the casing, a gap, an empty bay or an indicator light to move the whole charger. A click without dragging keeps the game's usual behavior.
 
 ## Enable and configure
 
-From the main menu, enable **Better Battery Charger** in **Mods**, then restart the game. To keep plain dragging for the whole charger, open the mod's gear menu, turn on **Require Shift** and press **Apply**. Either Shift key works. This setting takes effect immediately.
+From the main menu, enable **Drag Batteries from Chargers** in **Mods**, then restart the game. To keep plain dragging for the whole charger, open the mod's gear menu, turn on **Require Shift** and press **Apply**. Either Shift key works. This setting takes effect immediately.
 
 The mod checks the pixel where you pressed the mouse. It follows the battery artwork through rotation and flipping. The game handles the actual move and checks the destination. Cancel a drag or release over an invalid destination to leave the battery in the charger.
 
@@ -25,4 +25,4 @@ For a live check, put batteries with different charge levels into a recharger on
 
 ## Diagnostics
 
-On Windows, logs and settings live under `%USERPROFILE%/AppData/LocalLow/Questing Goose Studio/Probably Stolen/`. Check `Player.log` and `Player-prev.log` for `[Better Battery Charger]` and exception stacks, `mod-audit.log` for scanner results and `ModConfigs/better_battery_charger.json` for settings. Preserve the logs before restarting. If the Unity crash handler produces a dump, check `%TEMP%/Questing Goose Studio/Probably Stolen/Crashes/`. No native dump folder was present on the test machine.
+On Windows, logs and settings live under `%USERPROFILE%/AppData/LocalLow/Questing Goose Studio/Probably Stolen/`. Check `Player.log` and `Player-prev.log` for `[Drag Batteries from Chargers]` and exception stacks, `mod-audit.log` for scanner results and `ModConfigs/better_battery_charger.json` for settings. Preserve the logs before restarting. If the Unity crash handler produces a dump, check `%TEMP%/Questing Goose Studio/Probably Stolen/Crashes/`. No native dump folder was present on the test machine.

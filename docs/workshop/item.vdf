@@ -1,0 +1,10 @@
+"workshopitem"
+{
+    "appid"           "4348910"
+    "publishedfileid" "0"
+    "contentfolder"   "<absolute-content-directory>"
+    "previewfile"     "<absolute-preview-file>"
+    "visibility"      "0"
+    "title"           "Drag Batteries from Chargers / 直接从充能器拖出电池"
+    "changenote"      "1.0.0 - Drag a battery out of a closed charger. Optional Shift control. 无需打开充能器即可拖出单节电池，可选按住 Shift 操作。"
+}
