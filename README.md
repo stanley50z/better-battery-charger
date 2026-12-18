@@ -2,6 +2,10 @@
 
 Left-drag a visible battery straight out of the standard 2×4 recharger in [Probably Stolen](https://store.steampowered.com/app/4348910/). Grab the casing, a gap, an empty bay or an indicator light to move the whole charger. A click without dragging keeps the game's usual behavior.
 
+## License
+
+The mod's source code is available under the [MIT License](LICENSE). Game artwork shown in screenshots belongs to its respective owners.
+
 ## Enable and configure
 
 From the main menu, enable **Drag Batteries from Chargers** in **Mods**, then restart the game. To keep plain dragging for the whole charger, open the mod's gear menu, turn on **Require Shift** and press **Apply**. Either Shift key works. This setting takes effect immediately.

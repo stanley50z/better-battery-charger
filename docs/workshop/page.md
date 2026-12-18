@@ -27,6 +27,8 @@ Enable the mod and restart the game. Charging speed and battery capacity stay th
 Automated checks passed on Probably Stolen 1.0.1.6. No dependencies, extra permissions or custom save data.\
 已通过《深空当铺》1.0.1.6 自动化测试，无需前置模组或额外权限，不添加自定义存档数据。
 
+[Source code on GitHub / 源代码 (MIT)](https://github.com/stanley50z/better-battery-charger)
+
 ---
 
 <details>
