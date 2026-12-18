@@ -29,6 +29,15 @@ Automated checks passed on Probably Stolen 1.0.1.6. No dependencies, extra permi
 
 [Source code on GitHub / 源代码 (MIT)](https://github.com/stanley50z/better-battery-charger)
 
+## My other mods / 我的其他模组
+
+- [Cross-Tab Hoppers / 跨页料斗](https://steamcommunity.com/sharedfiles/filedetails/?id=3854637658)\
+  Move items across all tabs in a container. / 让料斗跨页取放物品。
+- [Better Junker QoL / 废料客工具优化](https://steamcommunity.com/sharedfiles/filedetails/?id=3856495532)\
+  Pack materials automatically and unload full packs at 20. / 自动打包材料，满 20 自动移出。
+- [Better Phonebook / 电话簿优化](https://steamcommunity.com/sharedfiles/filedetails/?id=3856703445)\
+  Skip the ringing and set up automatic orders. / 跳过响铃，按需开启自动订货。
+
 ---
 
 <details>
