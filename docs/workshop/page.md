@@ -40,7 +40,7 @@ The cover and gallery use existing inventory screenshots. The arrows and gold ou
 
 ### Upload files
 
-Use [the item template](item.vdf) for the first submission. Replace the two path placeholders in a working copy. Stage only `BetterBatteryCharger.dll` and [manifest.xml](../../manifest.xml). Keep the cover and gallery outside the download. Use the assigned item ID for all later updates.
+Use [the item template](item.vdf) to update [Drag Batteries from Chargers on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3858062919). Keep item ID `3858062919` and replace the two path placeholders in a working copy. Stage only `BetterBatteryCharger.dll` and [manifest.xml](../../manifest.xml). Keep the cover and gallery outside the download.
 
 [The listing text](description.bbcode) is ready to paste. Upload the three numbered PNGs in order. Once hosted, put each URL in an `[img]…[/img]` tag on its own line under the matching Chinese paragraph, as shown above. The first two images go inside the list. The third goes under Settings.
 
