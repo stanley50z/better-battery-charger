@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>better_battery_charger</ID>
+  <Name>Better Battery Charger</Name>
+  <Author>stanley50z</Author>
+  <ModVersion>1.0.0</ModVersion>
+  <Description>Left-drag a visible battery out of the recharger. Drag the frame or a gap to move the charger. Enable Require Shift in settings to use Shift + left-drag for batteries. No custom save data.</Description>
+  <GameVersions><Version>1.0.1</Version></GameVersions>
+  <Prerequisites />
+  <Assemblies><Assembly>BetterBatteryCharger.dll</Assembly></Assemblies>
+  <Capabilities />
+</Manifest>
