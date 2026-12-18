@@ -42,7 +42,7 @@ The cover and gallery use existing inventory screenshots. The arrows and gold ou
 
 Use [the item template](item.vdf) to update [Drag Batteries from Chargers on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3858062919). Keep item ID `3858062919` and replace the two path placeholders in a working copy. Stage only `BetterBatteryCharger.dll` and [manifest.xml](../../manifest.xml). Keep the cover and gallery outside the download.
 
-[The listing text](description.bbcode) is ready to paste. Upload the three numbered PNGs in order. Once hosted, put each URL in an `[img]…[/img]` tag on its own line under the matching Chinese paragraph, as shown above. The first two images go inside the list. The third goes under Settings.
+[The listing text](description.bbcode) embeds the three gallery screenshots in order. The first two follow the feature descriptions and the third follows Settings. If you replace a screenshot, update its hosted URL in the matching `[img]` tag.
 
 Suggested tags are `Mod`, `Quality of Life` and `UI`.
 
