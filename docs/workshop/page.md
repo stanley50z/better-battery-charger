@@ -42,7 +42,7 @@ The cover and gallery use existing inventory screenshots. The arrows and gold ou
 
 ### Upload files
 
-Use [the item template](item.vdf) to update [Drag Batteries from Chargers on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3858062919). Keep item ID `3858062919` and replace the two path placeholders in a working copy. Stage only `BetterBatteryCharger.dll` and [manifest.xml](../../manifest.xml). Keep the cover and gallery outside the download.
+From the mods library root, use `python tools/workshop.py 3858062919` for [Drag Batteries from Chargers on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3858062919). Pass a clean folder containing only `BetterBatteryCharger.dll` and [manifest.xml](../../manifest.xml) to `--content`. Keep the cover and gallery outside the download. Review the preview before adding `--submit`.
 
 [The listing text](description.bbcode) embeds the three gallery screenshots in order. The first two follow the feature descriptions and the third follows Settings. If you replace a screenshot, update its hosted URL in the matching `[img]` tag.
 
