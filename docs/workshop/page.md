@@ -37,6 +37,8 @@ Automated checks passed on Probably Stolen 1.0.1.6. No dependencies, extra permi
   Pack materials automatically and unload full packs at 20. / 自动打包材料，满 20 自动移出。
 - [Better Phonebook / 电话簿优化](https://steamcommunity.com/sharedfiles/filedetails/?id=3856703445)\
   Skip the ringing and set up automatic orders. / 跳过响铃，按需开启自动订货。
+- [Better Counter / 卖货优化](https://steamcommunity.com/sharedfiles/filedetails/?id=3858717094)\
+  Fill the counter for a buyer in one click. / 一键为顾客上架。
 
 ---
 
